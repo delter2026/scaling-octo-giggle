@@ -2,6 +2,10 @@
 
 基于余秋雨《文化苦旅》制作的读书分享会演示文稿，共 11 页。
 
+## 在线成品
+
+飞书幻灯片（可直接打开放映）：https://my.feishu.cn/slides/Z6pWsdbTclOU4udNPulcl5PknFc
+
 ## 目录
 
 ```
