@@ -1,0 +1,65 @@
+<slide xmlns="https://www.larkoffice.com/sml/2.0" id="pff">
+    <style>
+      <fill id="fff">
+        <fillColor color="rgba(241, 233, 216, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <img id="bUH" src="VQL4bSSKhow8LOxU1kUchVKgnWh" width="960" height="540" topLeftX="0" topLeftY="0">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="50.15625" bottomOffset="50.15625"/>
+      </img>
+      <shape width="960" height="540" topLeftX="0" topLeftY="0" presetHandlers="0" type="rect" id="bUA">
+        <fill>
+          <fillColor color="rgba(28, 22, 18, 0.62)"/>
+        </fill>
+        <content fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)"/>
+      </shape>
+      <shape width="400" height="22" topLeftX="72" topLeftY="60" type="text" id="bUk">
+        <content textType="caption" fontSize="11" fontFamily="思源黑体" color="rgba(241, 233, 216, 0.749)" letterSpacing="2">
+          <p>READING SALON · 读书分享会</p>
+        </content>
+      </shape>
+      <shape width="700" height="120" topLeftX="72" topLeftY="180" type="text" id="bUC">
+        <content textType="title" fontSize="92" fontFamily="思源宋体" color="rgba(241, 233, 216, 1)" bold="true" letterSpacing="6">
+          <p>文化苦旅</p>
+        </content>
+      </shape>
+      <shape width="600" height="28" topLeftX="76" topLeftY="312" type="text" id="bUY">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(241, 233, 216, 0.851)" letterSpacing="3">
+          <p>A BITTER JOURNEY OF CULTURE</p>
+        </content>
+      </shape>
+      <line id="bUy" startX="76" startY="358" endX="160.00595217006946" endY="358">
+        <border color="rgba(181, 68, 58, 1)"/>
+      </line>
+      <shape width="500" height="30" topLeftX="76" topLeftY="372" type="text" id="bUQ">
+        <content fontSize="16" fontFamily="思源宋体" color="rgba(241, 233, 216, 1)">
+          <p>余秋雨 著　·　一次对中华文明的长途叩问</p>
+        </content>
+      </shape>
+      <shape width="68" height="68" topLeftX="820" topLeftY="408" presetHandlers="0" type="rect" id="bUX">
+        <fill>
+          <fillColor color="rgba(181, 68, 58, 1)"/>
+        </fill>
+        <content fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)"/>
+      </shape>
+      <shape width="68" height="68" topLeftX="820" topLeftY="408" type="text" id="bUP">
+        <content fontSize="22" fontFamily="思源宋体" color="rgba(241, 233, 216, 1)" bold="true" textAlign="center">
+          <p>苦旅</p>
+        </content>
+      </shape>
+      <shape width="520" height="20" topLeftX="72" topLeftY="496" type="text" id="bUM">
+        <content textType="caption" fontSize="10" fontFamily="思源黑体" color="rgba(241, 233, 216, 0.6)">
+          <p>中国人民公安大学 · 公安视听技术专业 · 读书分享会</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bUo">
+      <content>
+        <p>大家好，今天想和大家分享的这本书是余秋雨的《文化苦旅》。</p>
+        <p>这不是一本普通的游记，而是一个文人用脚丈量中华文明的旅程。</p>
+        <p>封面这张图是敦煌莫高窟的壁画，也是这本书里最让人心头一紧的地方。</p>
+        <p>接下来我们一起走走这趟"苦旅"。</p>
+      </content>
+    </note>
+  </slide>
