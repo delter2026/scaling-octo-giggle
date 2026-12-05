@@ -1,0 +1,62 @@
+<slide xmlns="https://www.larkoffice.com/sml/2.0" id="pfV">
+    <style>
+      <fill id="ffV">
+        <fillColor color="rgba(241, 233, 216, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="400" height="20" topLeftX="72" topLeftY="56" type="text" id="bUj">
+        <content textType="caption" fontSize="11" fontFamily="思源黑体" color="rgba(181, 68, 58, 1)" letterSpacing="2">
+          <p>01 · ABOUT THE AUTHOR</p>
+        </content>
+      </shape>
+      <shape width="600" height="56" topLeftX="72" topLeftY="86" type="text" id="bUS">
+        <content textType="title" fontSize="38" fontFamily="思源宋体" color="rgba(42, 42, 42, 1)" bold="true">
+          <p>一个人，一本书，一趟路</p>
+        </content>
+      </shape>
+      <line id="bUL" startX="72" startY="160" endX="120.01041553663121" endY="160">
+        <border color="rgba(181, 68, 58, 1)"/>
+      </line>
+      <shape width="480" height="60" topLeftX="72" topLeftY="190" type="text" id="bUT">
+        <content fontSize="16" fontFamily="思源宋体" color="rgba(42, 42, 42, 1)" lineSpacing="multiple:1.7">
+          <p>余秋雨，1946 年生，浙江余姚人。时任上海戏剧学院院长，</p>
+          <p>1990 年代初辞职，独自踏上寻访中华文明的漫漫长路。</p>
+        </content>
+      </shape>
+      <shape width="480" height="40" topLeftX="72" topLeftY="280" type="text" id="bUq">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(90, 80, 70, 1)" lineSpacing="multiple:1.6">
+          <p>1992 年《文化苦旅》结集出版，开启了"文化大散文"这一文体，</p>
+          <p>影响了整整一代中国人重新打量自己的文化根脉。</p>
+        </content>
+      </shape>
+      <shape width="480" height="80" topLeftX="72" topLeftY="368" type="text" id="bUR">
+        <content fontSize="14" fontFamily="思源黑体" color="rgba(120, 110, 95, 1)" lineSpacing="multiple:1.7">
+          <p>· 初版至今三十余年，累计发行逾千万册</p>
+          <p>· 被列入两岸三地中学语文推荐读物</p>
+          <p>· 2024 年推出三十周年定稿版，篇目有增删</p>
+        </content>
+      </shape>
+      <img id="bUO" src="TvJKbkfEKo2rVoxrywtc3uP4nVh" width="260" height="260" topLeftX="630" topLeftY="170">
+        <crop type="ellipse" leftOffset="14.82000000000005" rightOffset="14.819999999999993" topOffset="0" bottomOffset="0"/>
+      </img>
+      <shape width="260" height="22" topLeftX="630" topLeftY="446" type="text" id="bUN">
+        <content textType="caption" fontSize="11" fontFamily="思源黑体" color="rgba(120, 110, 95, 1)" letterSpacing="1" textAlign="center">
+          <p>余秋雨　YU QIUYU</p>
+        </content>
+      </shape>
+      <shape width="40" height="18" topLeftX="880" topLeftY="500" type="text" id="bUf">
+        <content textType="caption" fontSize="10" fontFamily="思源黑体" color="rgba(160, 150, 135, 1)" textAlign="right">
+          <p>02 / 11</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bUi">
+      <content>
+        <p>先说作者。余秋雨本来是上海戏剧学院的院长，学者出身。</p>
+        <p>九十年代初他做了一个在当时很大胆的决定：辞职，一个人出去走。</p>
+        <p>他去了敦煌、都江堰、阳关、天一阁这些地方，边走边写，后来结集就是这本《文化苦旅》。</p>
+        <p>这本书一出来就火了，"文化大散文"这个说法也是从它开始的。</p>
+      </content>
+    </note>
+  </slide>
